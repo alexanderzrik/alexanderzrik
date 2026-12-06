@@ -74,12 +74,10 @@ I'm always exploring new skills, tools, and ideas. Learning is my default mode.
 
 ## 📊 GitHub Stats / الإحصائيات
 
-![Alexander's GitHub stats](https://github-readme-stats.vercel.app/api?username=alexanderzrik&show_icons=true&theme=default&hide_title=false)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alexanderzrik&layout=compact&theme=default)
-
----
-
+- 🏆 **Graduated with Honors** (BSc Software Engineering)
+- 🎓 **MSc Student** in AI & Web Sciences
+- 🚀 **Building** Zreik AI, ShipFlow, and ERP-
+- 🌍 **Based in** Syria
 ## 📫 Let's Connect / تواصل معي
 
 - 💼 **LinkedIn:** [Alexander Zreik](https://www.linkedin.com/in/alexander-zreik-9864993b6/)
