@@ -52,37 +52,39 @@ I'm always exploring new skills, tools, and ideas. Learning is my default mode.
 
 ---
 
-## 🛠 Tech Stack / التقنيات
+<div align="left">
 
-**Backend & Frameworks**
+  <!-- Backend & Frameworks -->
+  <img alt="C#" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/C%23.svg" />
+  <img alt=".NET" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/dotnet.svg" />
+  <img alt="Python" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Python.svg" />
+  <img alt="Flask" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Flask.svg" />
+  <img alt="SQL Server" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/SQL%20Server.svg" />
+  <img alt="Node.js" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Node.js.svg" />
+  
+  <br/>
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+  <!-- Frontend -->
+  <img alt="JavaScript" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/JavaScript.svg" />
+  <img alt="HTML5" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/HTML5.svg" />
+  <img alt="CSS3" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/CSS.svg" />
 
-**Frontend**
+  <br/>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+  <!-- AI · Data · Robotics -->
+  <img alt="Jupyter" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Jupyter.svg" />
+  <img alt="Pandas" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Pandas.svg" />
+  <img alt="OpenCV" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/OpenCV.svg" />
+  <img alt="Raspberry Pi" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Raspberry%20Pi.svg" />
 
-**AI · Data · Robotics**
+  <br/>
 
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberry-pi&logoColor=white)
+  <!-- Tools -->
+  <img alt="Git" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Git.svg" />
+  <img alt="GitHub" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/GitHub.svg" />
+  <img alt="Visual Studio" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Visual%20Studio.svg" />
 
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
-
----
+</div>
 
 ## 🌟 Featured Projects / المشاريع المميزة
 
